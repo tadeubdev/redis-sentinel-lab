@@ -1,0 +1,16 @@
+{
+  "name": "redis-sentinel-lab",
+  "version": "1.0.0",
+  "description": "Rodando projeto: ```bash docker compose up -d redis-master redis-replica docker compose up -d sentinel-1 sentinel-2 sentinel-3 docker ps ```",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ioredis": "^5.10.0"
+  }
+}
