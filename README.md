@@ -1,5 +1,7 @@
 # Redis Sentinel
 
+![Diagrama do ambiente](./diagramas/diagrama001.png)
+
 Lab simples com:
 
 - 1 Redis master
